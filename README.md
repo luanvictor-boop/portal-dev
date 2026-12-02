@@ -18,4 +18,4 @@ Projeto desenvolvido na Unidade Curricular de Versionamento (SENAI).
 
 - [x] Configuração do repositório e `.gitignore`
 - [x] Estrutura inicial HTML e CSS
-- [x] Página de contato
+- [ ] Página de contato
