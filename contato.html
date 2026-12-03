@@ -1,16 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<title>Contato - Portal Dev</title>
+<head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contato - Portal Dev</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header><h1>Fale Comigo</h1>
+<header>
+<h1>Fale Comigo</h1>
 <nav>
 <a href="index.html">Início</a>
 <a href="contato.html">Contato</a>
-</nav></header>
-<main><section class="card"><p>E-mail: aluno@senai.br</p></section></main>
+</nav>
+</header>
+<main>
+<section class="card">
+<h2>Informações de Contato</h2>
+<p><strong>Nome:</strong> Luan Victor Vieira Felix</p>
+<p><strong>E-mail:</strong> seu-email@exemplo.com</p>
+<p><strong>GitHub:</strong> <a href="https://github.com/luanvictor-boop">github.com/luanvictor-boop</a></p>
+</section>
+<section class="card">
+<h2>Envie uma Mensagem</h2>
+<form action="mailto:seu-email@exemplo.com" method="post" enctype="text/plain">
+<label for="nome">Nome</label>
+<input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+<label for="email">E-mail</label>
+<input type="email" id="email" name="email" placeholder="seu-email@exemplo.com" required>
+<label for="assunto">Assunto</label>
+<select id="assunto" name="assunto">
+<option>Dúvida</option>
+<option>Proposta de projeto</option>
+<option>Feedback</option>
+</select>
+<label for="mensagem">Mensagem</label>
+<textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+<button type="submit">Enviar</button>
+</form>
+</section>
+</main>
+<footer>
+<p>SENAI • Desenvolvimento de Sistemas - 2026</p>
+</footer>
 </body>
 </html>
